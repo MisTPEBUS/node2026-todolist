@@ -1,0 +1,14 @@
+{
+  "name": "node2026-todolist",
+  "version": "1.0.0",
+  "description": "Todo List REST API built with the native Node.js http module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "ISC"
+}
